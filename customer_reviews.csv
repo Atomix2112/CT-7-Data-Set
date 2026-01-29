@@ -1,0 +1,801 @@
+review_id,product_id,customer_id,rating,review_text,review_date
+R00001,P0063,C00364,2,Packaging was damaged.,2025-02-18
+R00002,P0029,C00033,1,Packaging was damaged.,2024-08-21
+R00003,P0118,C00108,3,Would purchase again.,2024-04-14
+R00004,P0081,C00383,3,Packaging was damaged.,2024-05-15
+R00005,P0113,C00343,5,Below average performance.,2025-08-10
+R00006,P0111,C00318,2,Met expectations.,2023-12-26
+R00007,P0025,C00220,5,Below average performance.,2024-12-20
+R00008,P0016,C00220,5,Below average performance.,2024-05-22
+R00009,P0050,C00275,2,Excellent quality and value.,2024-01-04
+R00010,P0081,C00101,3,Item not as described.,2025-02-14
+R00011,P0111,C00031,1,Packaging was damaged.,2024-04-01
+R00012,P0111,C00050,3,Sturdy build and easy to use.,2024-06-02
+R00013,P0085,C00170,3,Great customer support.,2025-04-12
+R00014,P0108,C00359,3,Item not as described.,2025-05-06
+R00015,P0112,C00017,2,Item not as described.,2024-04-09
+R00016,P0091,C00220,3,Arrived late but works well.,2024-07-12
+R00017,P0118,C00196,2,Packaging was damaged.,2024-09-18
+R00018,P0005,C00262,2,Below average performance.,2024-06-25
+R00019,P0022,C00316,1,Packaging was damaged.,2025-08-26
+R00020,P0033,C00275,5,Arrived late but works well.,2025-09-30
+R00021,P0040,C00186,2,Below average performance.,2025-05-26
+R00022,P0002,C00215,1,Great customer support.,2024-06-30
+R00023,P0099,C00040,5,Packaging was damaged.,2025-03-27
+R00024,P0107,C00380,2,Packaging was damaged.,2025-09-19
+R00025,P0083,C00301,4,Sturdy build and easy to use.,2025-01-21
+R00026,P0104,C00042,5,Sturdy build and easy to use.,2024-10-15
+R00027,P0091,C00326,5,Item not as described.,2023-11-09
+R00028,P0104,C00152,3,Met expectations.,2025-01-05
+R00029,P0036,C00150,5,Packaging was damaged.,2024-07-23
+R00030,P0059,C00053,4,Would purchase again.,2023-12-31
+R00031,P0039,C00213,1,Below average performance.,2024-08-06
+R00032,P0002,C00334,3,Would purchase again.,2025-10-10
+R00033,P0105,C00152,1,Packaging was damaged.,2025-06-21
+R00034,P0053,C00145,2,Packaging was damaged.,2024-01-17
+R00035,P0018,C00123,5,Excellent quality and value.,2025-08-07
+R00036,P0046,C00115,1,Top-notch and highly recommended.,2024-05-06
+R00037,P0023,C00366,3,Arrived late but works well.,2024-10-12
+R00038,P0054,C00209,1,Would purchase again.,2023-10-17
+R00039,P0090,C00056,1,Great customer support.,2025-07-12
+R00040,P0075,C00284,1,Would purchase again.,2025-07-18
+R00041,P0112,C00194,2,Below average performance.,2024-07-24
+R00042,P0001,C00034,3,Item not as described.,2025-10-02
+R00043,P0036,C00065,2,Below average performance.,2024-04-10
+R00044,P0114,C00111,3,Arrived late but works well.,2024-09-19
+R00045,P0084,C00384,5,Packaging was damaged.,2025-07-27
+R00046,P0095,C00131,4,Sturdy build and easy to use.,2024-03-30
+R00047,P0072,C00312,2,Packaging was damaged.,2023-10-31
+R00048,P0040,C00022,2,Would purchase again.,2023-12-30
+R00049,P0088,C00388,4,Packaging was damaged.,2024-08-23
+R00050,P0118,C00100,4,Below average performance.,2025-09-11
+R00051,P0084,C00231,3,Excellent quality and value.,2024-11-14
+R00052,P0119,C00118,3,Top-notch and highly recommended.,2025-01-15
+R00053,P0079,C00268,1,Packaging was damaged.,2024-06-14
+R00054,P0030,C00293,1,Below average performance.,2025-09-07
+R00055,P0020,C00240,5,Below average performance.,2024-03-14
+R00056,P0038,C00041,4,Below average performance.,2024-11-02
+R00057,P0002,C00058,4,Item not as described.,2024-08-12
+R00058,P0006,C00063,5,Met expectations.,2024-10-19
+R00059,P0106,C00327,3,Met expectations.,2025-09-16
+R00060,P0082,C00389,1,Item not as described.,2023-12-26
+R00061,P0036,C00091,1,Packaging was damaged.,2023-12-29
+R00062,P0078,C00345,3,Would purchase again.,2025-04-26
+R00063,P0026,C00017,4,Met expectations.,2024-08-07
+R00064,P0098,C00375,1,Sturdy build and easy to use.,2025-08-06
+R00065,P0118,C00282,4,Sturdy build and easy to use.,2023-11-15
+R00066,P0094,C00177,5,Met expectations.,2025-05-16
+R00067,P0071,C00093,1,Met expectations.,2024-09-24
+R00068,P0059,C00316,5,Arrived late but works well.,2023-11-26
+R00069,P0030,C00027,4,Would purchase again.,2025-02-12
+R00070,P0082,C00081,4,Item not as described.,2025-07-22
+R00071,P0022,C00125,5,Item not as described.,2024-01-07
+R00072,P0017,C00038,4,Packaging was damaged.,2025-08-13
+R00073,P0031,C00336,2,Packaging was damaged.,2024-04-27
+R00074,P0056,C00393,1,Arrived late but works well.,2024-09-09
+R00075,P0081,C00288,4,Excellent quality and value.,2024-04-08
+R00076,P0031,C00257,3,Great customer support.,2024-12-01
+R00077,P0013,C00009,3,Met expectations.,2025-05-14
+R00078,P0091,C00306,5,Sturdy build and easy to use.,2023-12-09
+R00079,P0084,C00236,3,Below average performance.,2024-12-16
+R00080,P0017,C00232,4,Arrived late but works well.,2024-09-07
+R00081,P0093,C00243,4,Below average performance.,2024-09-28
+R00082,P0039,C00365,5,Sturdy build and easy to use.,2025-06-03
+R00083,P0099,C00134,1,Arrived late but works well.,2024-04-11
+R00084,P0008,C00165,1,Item not as described.,2024-10-30
+R00085,P0107,C00126,1,Sturdy build and easy to use.,2024-04-29
+R00086,P0038,C00295,4,Item not as described.,2025-06-10
+R00087,P0015,C00132,3,Great customer support.,2024-01-05
+R00088,P0114,C00202,5,Excellent quality and value.,2025-04-23
+R00089,P0001,C00394,2,Would purchase again.,2024-02-15
+R00090,P0097,C00113,4,Sturdy build and easy to use.,2024-09-10
+R00091,P0003,C00355,4,Arrived late but works well.,2024-07-25
+R00092,P0103,C00008,5,Packaging was damaged.,2025-08-08
+R00093,P0038,C00023,3,Packaging was damaged.,2025-05-24
+R00094,P0048,C00113,2,Great customer support.,2024-07-02
+R00095,P0063,C00244,3,Sturdy build and easy to use.,2023-11-26
+R00096,P0062,C00327,2,Met expectations.,2025-09-19
+R00097,P0015,C00373,3,Sturdy build and easy to use.,2024-10-18
+R00098,P0062,C00191,1,Top-notch and highly recommended.,2024-07-07
+R00099,P0106,C00066,1,Would purchase again.,2023-10-13
+R00100,P0082,C00294,2,Packaging was damaged.,2023-11-26
+R00101,P0038,C00148,4,Below average performance.,2024-07-06
+R00102,P0095,C00158,1,Top-notch and highly recommended.,2024-12-03
+R00103,P0020,C00176,5,Below average performance.,2024-07-28
+R00104,P0059,C00217,5,Sturdy build and easy to use.,2025-09-12
+R00105,P0007,C00010,3,Arrived late but works well.,2025-05-01
+R00106,P0101,C00188,1,Excellent quality and value.,2024-04-24
+R00107,P0091,C00081,4,Top-notch and highly recommended.,2024-11-12
+R00108,P0072,C00393,3,Top-notch and highly recommended.,2024-04-29
+R00109,P0078,C00363,5,Met expectations.,2024-05-01
+R00110,P0114,C00314,3,Item not as described.,2024-03-20
+R00111,P0079,C00088,2,Packaging was damaged.,2025-05-23
+R00112,P0071,C00400,3,Would purchase again.,2024-10-24
+R00113,P0097,C00110,3,Great customer support.,2024-05-16
+R00114,P0052,C00268,4,Sturdy build and easy to use.,2025-06-25
+R00115,P0098,C00245,1,Sturdy build and easy to use.,2024-03-31
+R00116,P0004,C00363,5,Met expectations.,2024-09-28
+R00117,P0001,C00145,3,Packaging was damaged.,2025-02-22
+R00118,P0105,C00285,1,Packaging was damaged.,2024-03-06
+R00119,P0078,C00057,5,Sturdy build and easy to use.,2024-10-27
+R00120,P0095,C00292,4,Item not as described.,2025-07-07
+R00121,P0038,C00196,3,Packaging was damaged.,2025-01-05
+R00122,P0114,C00007,1,Item not as described.,2024-05-10
+R00123,P0053,C00147,3,Excellent quality and value.,2025-02-03
+R00124,P0084,C00028,2,Below average performance.,2025-03-16
+R00125,P0003,C00105,1,Met expectations.,2024-11-15
+R00126,P0099,C00214,3,Below average performance.,2025-01-13
+R00127,P0110,C00005,2,Packaging was damaged.,2024-08-29
+R00128,P0097,C00109,3,Top-notch and highly recommended.,2025-08-27
+R00129,P0015,C00177,3,Arrived late but works well.,2024-05-16
+R00130,P0003,C00252,3,Great customer support.,2025-07-20
+R00131,P0092,C00385,5,Excellent quality and value.,2025-03-23
+R00132,P0091,C00377,3,Packaging was damaged.,2024-05-11
+R00133,P0111,C00300,5,Packaging was damaged.,2025-03-20
+R00134,P0111,C00374,3,Top-notch and highly recommended.,2025-09-23
+R00135,P0033,C00140,5,Would purchase again.,2025-03-26
+R00136,P0083,C00018,3,Great customer support.,2025-01-09
+R00137,P0056,C00117,2,Packaging was damaged.,2024-03-11
+R00138,P0033,C00301,4,Top-notch and highly recommended.,2025-02-16
+R00139,P0031,C00051,4,Sturdy build and easy to use.,2025-07-15
+R00140,P0004,C00005,1,Would purchase again.,2024-02-04
+R00141,P0096,C00194,3,Packaging was damaged.,2024-11-20
+R00142,P0106,C00301,1,Great customer support.,2025-07-17
+R00143,P0092,C00059,2,Excellent quality and value.,2024-10-26
+R00144,P0120,C00201,5,Item not as described.,2024-03-22
+R00145,P0080,C00386,3,Packaging was damaged.,2024-04-08
+R00146,P0113,C00338,2,Top-notch and highly recommended.,2025-05-27
+R00147,P0107,C00184,1,Arrived late but works well.,2024-04-11
+R00148,P0092,C00291,3,Met expectations.,2025-05-25
+R00149,P0079,C00153,4,Arrived late but works well.,2024-06-02
+R00150,P0112,C00272,2,Item not as described.,2024-05-24
+R00151,P0022,C00314,3,Arrived late but works well.,2024-08-29
+R00152,P0031,C00297,2,Excellent quality and value.,2025-09-12
+R00153,P0060,C00300,3,Sturdy build and easy to use.,2025-01-20
+R00154,P0085,C00110,1,Arrived late but works well.,2023-10-11
+R00155,P0032,C00148,3,Below average performance.,2024-02-27
+R00156,P0071,C00059,4,Packaging was damaged.,2024-05-31
+R00157,P0097,C00196,2,Would purchase again.,2024-10-27
+R00158,P0008,C00373,1,Great customer support.,2024-08-31
+R00159,P0078,C00288,2,Below average performance.,2025-02-23
+R00160,P0062,C00244,2,Arrived late but works well.,2024-05-15
+R00161,P0089,C00340,1,Item not as described.,2025-06-03
+R00162,P0096,C00295,5,Met expectations.,2024-01-25
+R00163,P0028,C00399,3,Would purchase again.,2023-12-30
+R00164,P0066,C00199,3,Item not as described.,2025-10-04
+R00165,P0017,C00200,4,Item not as described.,2024-02-03
+R00166,P0091,C00285,3,Met expectations.,2024-01-26
+R00167,P0002,C00129,4,Great customer support.,2024-05-22
+R00168,P0008,C00363,5,Arrived late but works well.,2024-10-24
+R00169,P0038,C00118,3,Would purchase again.,2023-10-29
+R00170,P0020,C00213,3,Would purchase again.,2024-02-20
+R00171,P0113,C00231,1,Arrived late but works well.,2025-06-07
+R00172,P0064,C00045,4,Item not as described.,2023-11-03
+R00173,P0101,C00066,4,Packaging was damaged.,2025-08-18
+R00174,P0021,C00290,1,Below average performance.,2024-10-06
+R00175,P0090,C00176,3,Would purchase again.,2024-06-26
+R00176,P0031,C00161,2,Excellent quality and value.,2024-10-05
+R00177,P0084,C00376,3,Arrived late but works well.,2023-11-25
+R00178,P0070,C00103,1,Top-notch and highly recommended.,2024-08-06
+R00179,P0114,C00040,3,Packaging was damaged.,2024-11-21
+R00180,P0015,C00199,3,Excellent quality and value.,2024-10-08
+R00181,P0057,C00015,1,Top-notch and highly recommended.,2025-03-03
+R00182,P0001,C00158,5,Packaging was damaged.,2024-07-08
+R00183,P0090,C00300,5,Excellent quality and value.,2024-10-24
+R00184,P0029,C00115,1,Below average performance.,2025-03-27
+R00185,P0066,C00183,4,Met expectations.,2025-04-08
+R00186,P0022,C00252,3,Sturdy build and easy to use.,2024-09-14
+R00187,P0061,C00017,3,Great customer support.,2025-08-08
+R00188,P0029,C00361,5,Great customer support.,2024-08-12
+R00189,P0009,C00304,4,Sturdy build and easy to use.,2024-09-21
+R00190,P0041,C00341,4,Great customer support.,2024-05-16
+R00191,P0021,C00387,5,Great customer support.,2025-01-12
+R00192,P0055,C00273,5,Packaging was damaged.,2025-04-14
+R00193,P0096,C00081,3,Top-notch and highly recommended.,2024-03-17
+R00194,P0096,C00203,2,Great customer support.,2024-09-20
+R00195,P0111,C00202,1,Excellent quality and value.,2024-09-28
+R00196,P0108,C00193,3,Met expectations.,2025-08-01
+R00197,P0040,C00202,3,Arrived late but works well.,2024-12-11
+R00198,P0026,C00025,3,Excellent quality and value.,2025-06-07
+R00199,P0048,C00016,2,Would purchase again.,2025-01-12
+R00200,P0077,C00183,1,Would purchase again.,2024-05-14
+R00201,P0003,C00059,3,Would purchase again.,2024-01-30
+R00202,P0096,C00102,3,Top-notch and highly recommended.,2024-11-15
+R00203,P0033,C00246,5,Item not as described.,2025-08-15
+R00204,P0097,C00288,5,Item not as described.,2024-09-16
+R00205,P0042,C00191,3,Arrived late but works well.,2025-08-19
+R00206,P0106,C00052,3,Sturdy build and easy to use.,2024-02-18
+R00207,P0077,C00281,4,Would purchase again.,2024-09-08
+R00208,P0043,C00397,5,Top-notch and highly recommended.,2024-12-09
+R00209,P0070,C00363,4,Below average performance.,2025-06-22
+R00210,P0004,C00080,1,Met expectations.,2024-06-21
+R00211,P0102,C00370,2,Top-notch and highly recommended.,2024-03-02
+R00212,P0064,C00361,4,Arrived late but works well.,2023-10-18
+R00213,P0070,C00340,1,Excellent quality and value.,2024-11-12
+R00214,P0051,C00028,4,Sturdy build and easy to use.,2025-02-04
+R00215,P0067,C00188,1,Packaging was damaged.,2023-12-18
+R00216,P0091,C00008,4,Met expectations.,2024-07-11
+R00217,P0104,C00220,2,Below average performance.,2025-01-11
+R00218,P0084,C00106,1,Met expectations.,2024-07-18
+R00219,P0018,C00318,3,Arrived late but works well.,2024-03-13
+R00220,P0020,C00101,4,Top-notch and highly recommended.,2024-03-04
+R00221,P0030,C00252,3,Met expectations.,2024-10-23
+R00222,P0074,C00091,1,Arrived late but works well.,2025-01-29
+R00223,P0052,C00101,5,Sturdy build and easy to use.,2023-11-03
+R00224,P0023,C00293,1,Sturdy build and easy to use.,2024-07-01
+R00225,P0047,C00031,5,Excellent quality and value.,2024-05-15
+R00226,P0003,C00161,2,Top-notch and highly recommended.,2024-03-01
+R00227,P0116,C00240,2,Met expectations.,2025-01-02
+R00228,P0050,C00096,3,Below average performance.,2024-10-30
+R00229,P0009,C00337,4,Packaging was damaged.,2025-08-22
+R00230,P0113,C00279,3,Great customer support.,2025-04-07
+R00231,P0019,C00041,3,Excellent quality and value.,2025-06-06
+R00232,P0036,C00229,1,Arrived late but works well.,2025-09-20
+R00233,P0040,C00251,5,Would purchase again.,2024-07-29
+R00234,P0027,C00377,1,Item not as described.,2023-12-04
+R00235,P0106,C00081,3,Arrived late but works well.,2024-05-20
+R00236,P0092,C00112,2,Great customer support.,2025-05-28
+R00237,P0107,C00018,1,Arrived late but works well.,2024-06-09
+R00238,P0115,C00398,1,Excellent quality and value.,2024-04-11
+R00239,P0072,C00400,4,Great customer support.,2025-08-28
+R00240,P0106,C00125,5,Would purchase again.,2024-06-16
+R00241,P0112,C00280,4,Packaging was damaged.,2024-04-04
+R00242,P0072,C00195,4,Top-notch and highly recommended.,2025-05-19
+R00243,P0082,C00397,1,Item not as described.,2024-11-11
+R00244,P0021,C00295,4,Top-notch and highly recommended.,2024-09-27
+R00245,P0110,C00021,1,Below average performance.,2025-02-26
+R00246,P0013,C00061,3,Would purchase again.,2024-02-06
+R00247,P0027,C00208,4,Would purchase again.,2025-09-08
+R00248,P0111,C00284,2,Arrived late but works well.,2024-06-23
+R00249,P0062,C00069,4,Top-notch and highly recommended.,2024-05-12
+R00250,P0040,C00392,1,Great customer support.,2024-02-03
+R00251,P0053,C00399,1,Met expectations.,2024-12-19
+R00252,P0080,C00201,1,Packaging was damaged.,2023-10-19
+R00253,P0040,C00020,1,Met expectations.,2024-02-24
+R00254,P0009,C00228,3,Sturdy build and easy to use.,2025-09-26
+R00255,P0027,C00173,3,Excellent quality and value.,2024-11-16
+R00256,P0081,C00059,3,Excellent quality and value.,2024-09-10
+R00257,P0003,C00236,3,Excellent quality and value.,2025-02-19
+R00258,P0056,C00154,1,Top-notch and highly recommended.,2023-11-06
+R00259,P0053,C00390,2,Great customer support.,2025-08-07
+R00260,P0004,C00003,2,Would purchase again.,2025-01-24
+R00261,P0040,C00090,3,Arrived late but works well.,2024-12-23
+R00262,P0052,C00305,4,Arrived late but works well.,2025-04-21
+R00263,P0056,C00278,2,Packaging was damaged.,2024-08-10
+R00264,P0065,C00084,4,Would purchase again.,2024-10-09
+R00265,P0078,C00286,4,Sturdy build and easy to use.,2024-08-01
+R00266,P0072,C00368,4,Met expectations.,2025-08-27
+R00267,P0071,C00258,2,Met expectations.,2024-01-28
+R00268,P0030,C00360,5,Sturdy build and easy to use.,2025-09-27
+R00269,P0025,C00295,2,Arrived late but works well.,2024-05-20
+R00270,P0039,C00358,5,Packaging was damaged.,2023-11-21
+R00271,P0080,C00286,5,Top-notch and highly recommended.,2025-04-25
+R00272,P0075,C00160,1,Would purchase again.,2025-03-22
+R00273,P0025,C00283,4,Would purchase again.,2025-08-24
+R00274,P0033,C00012,4,Top-notch and highly recommended.,2025-01-08
+R00275,P0063,C00335,3,Would purchase again.,2024-04-21
+R00276,P0054,C00188,1,Sturdy build and easy to use.,2025-04-24
+R00277,P0116,C00099,5,Sturdy build and easy to use.,2024-04-15
+R00278,P0051,C00306,5,Arrived late but works well.,2025-03-26
+R00279,P0112,C00235,4,Sturdy build and easy to use.,2024-12-04
+R00280,P0085,C00335,2,Top-notch and highly recommended.,2024-05-17
+R00281,P0052,C00069,4,Great customer support.,2024-06-19
+R00282,P0052,C00092,5,Packaging was damaged.,2025-02-23
+R00283,P0074,C00138,4,Excellent quality and value.,2024-12-25
+R00284,P0056,C00174,2,Great customer support.,2024-04-18
+R00285,P0114,C00387,4,Met expectations.,2025-07-08
+R00286,P0073,C00178,5,Item not as described.,2025-06-27
+R00287,P0001,C00295,3,Great customer support.,2024-07-14
+R00288,P0098,C00230,5,Great customer support.,2024-01-22
+R00289,P0031,C00100,4,Great customer support.,2024-03-31
+R00290,P0021,C00322,3,Excellent quality and value.,2024-03-19
+R00291,P0024,C00182,5,Met expectations.,2024-12-28
+R00292,P0019,C00217,2,Top-notch and highly recommended.,2025-03-25
+R00293,P0061,C00166,2,Arrived late but works well.,2024-04-25
+R00294,P0112,C00158,5,Met expectations.,2025-08-02
+R00295,P0060,C00326,2,Met expectations.,2023-12-30
+R00296,P0085,C00207,3,Packaging was damaged.,2024-09-04
+R00297,P0025,C00149,1,Sturdy build and easy to use.,2024-08-20
+R00298,P0020,C00058,5,Sturdy build and easy to use.,2024-07-08
+R00299,P0117,C00084,4,Great customer support.,2025-06-19
+R00300,P0026,C00397,5,Sturdy build and easy to use.,2025-08-10
+R00301,P0007,C00075,5,Top-notch and highly recommended.,2024-03-06
+R00302,P0067,C00068,2,Met expectations.,2024-07-24
+R00303,P0104,C00181,2,Below average performance.,2023-12-11
+R00304,P0056,C00187,4,Sturdy build and easy to use.,2024-07-21
+R00305,P0112,C00314,3,Item not as described.,2024-04-29
+R00306,P0072,C00166,3,Met expectations.,2024-10-10
+R00307,P0117,C00122,5,Excellent quality and value.,2025-05-06
+R00308,P0094,C00396,2,Met expectations.,2024-05-23
+R00309,P0011,C00206,3,Below average performance.,2025-05-26
+R00310,P0072,C00056,1,Excellent quality and value.,2025-03-25
+R00311,P0101,C00256,2,Below average performance.,2025-03-08
+R00312,P0017,C00398,3,Excellent quality and value.,2025-02-05
+R00313,P0072,C00345,2,Excellent quality and value.,2025-09-02
+R00314,P0047,C00275,3,Arrived late but works well.,2025-02-02
+R00315,P0044,C00124,2,Excellent quality and value.,2025-03-11
+R00316,P0064,C00121,5,Sturdy build and easy to use.,2025-07-27
+R00317,P0030,C00082,3,Sturdy build and easy to use.,2024-08-23
+R00318,P0043,C00247,3,Excellent quality and value.,2025-09-14
+R00319,P0107,C00241,2,Top-notch and highly recommended.,2025-09-29
+R00320,P0016,C00332,5,Packaging was damaged.,2024-08-14
+R00321,P0119,C00384,5,Packaging was damaged.,2023-12-09
+R00322,P0004,C00067,4,Met expectations.,2024-11-15
+R00323,P0085,C00229,4,Excellent quality and value.,2024-03-29
+R00324,P0050,C00329,1,Met expectations.,2025-09-10
+R00325,P0034,C00093,4,Top-notch and highly recommended.,2025-08-29
+R00326,P0104,C00028,3,Arrived late but works well.,2025-01-31
+R00327,P0035,C00245,2,Excellent quality and value.,2024-07-21
+R00328,P0064,C00214,1,Great customer support.,2023-10-26
+R00329,P0013,C00385,4,Excellent quality and value.,2024-12-16
+R00330,P0107,C00396,4,Arrived late but works well.,2025-04-03
+R00331,P0027,C00068,1,Top-notch and highly recommended.,2024-12-03
+R00332,P0072,C00387,4,Sturdy build and easy to use.,2025-06-17
+R00333,P0041,C00390,4,Excellent quality and value.,2024-12-25
+R00334,P0042,C00129,4,Below average performance.,2023-11-23
+R00335,P0029,C00209,1,Would purchase again.,2023-12-22
+R00336,P0016,C00131,3,Arrived late but works well.,2024-11-12
+R00337,P0107,C00179,1,Excellent quality and value.,2025-03-07
+R00338,P0053,C00003,1,Packaging was damaged.,2024-05-01
+R00339,P0046,C00376,4,Packaging was damaged.,2025-09-14
+R00340,P0069,C00137,3,Packaging was damaged.,2024-10-05
+R00341,P0037,C00146,2,Met expectations.,2025-05-07
+R00342,P0104,C00097,5,Excellent quality and value.,2024-06-20
+R00343,P0104,C00282,2,Item not as described.,2025-02-22
+R00344,P0106,C00150,4,Met expectations.,2024-08-12
+R00345,P0060,C00249,2,Arrived late but works well.,2025-02-25
+R00346,P0074,C00339,3,Packaging was damaged.,2024-05-06
+R00347,P0015,C00326,3,Met expectations.,2023-12-02
+R00348,P0021,C00318,4,Met expectations.,2024-07-22
+R00349,P0034,C00325,3,Great customer support.,2024-09-05
+R00350,P0086,C00210,4,Top-notch and highly recommended.,2024-03-16
+R00351,P0086,C00128,4,Arrived late but works well.,2025-03-31
+R00352,P0009,C00015,1,Excellent quality and value.,2024-09-06
+R00353,P0026,C00304,2,Excellent quality and value.,2025-07-24
+R00354,P0077,C00185,1,Met expectations.,2024-05-20
+R00355,P0118,C00165,4,Packaging was damaged.,2025-08-28
+R00356,P0018,C00307,5,Item not as described.,2024-12-21
+R00357,P0001,C00073,5,Would purchase again.,2025-05-21
+R00358,P0023,C00218,4,Below average performance.,2024-06-10
+R00359,P0033,C00020,5,Sturdy build and easy to use.,2025-06-23
+R00360,P0047,C00235,2,Below average performance.,2025-06-03
+R00361,P0095,C00135,1,Great customer support.,2025-06-08
+R00362,P0021,C00179,2,Packaging was damaged.,2024-06-26
+R00363,P0087,C00058,3,Item not as described.,2024-10-14
+R00364,P0080,C00009,1,Below average performance.,2024-03-24
+R00365,P0061,C00033,1,Would purchase again.,2024-01-20
+R00366,P0027,C00214,2,Top-notch and highly recommended.,2025-09-23
+R00367,P0101,C00136,1,Sturdy build and easy to use.,2024-07-12
+R00368,P0063,C00050,4,Would purchase again.,2024-04-25
+R00369,P0102,C00375,2,Item not as described.,2024-10-14
+R00370,P0052,C00226,5,Packaging was damaged.,2024-12-19
+R00371,P0064,C00304,2,Sturdy build and easy to use.,2024-10-04
+R00372,P0014,C00063,5,Top-notch and highly recommended.,2025-03-06
+R00373,P0101,C00125,2,Top-notch and highly recommended.,2024-09-06
+R00374,P0047,C00089,4,Great customer support.,2025-08-23
+R00375,P0007,C00353,3,Top-notch and highly recommended.,2025-06-24
+R00376,P0076,C00376,4,Arrived late but works well.,2024-05-08
+R00377,P0028,C00241,4,Excellent quality and value.,2025-07-05
+R00378,P0003,C00209,3,Met expectations.,2024-02-11
+R00379,P0022,C00377,5,Excellent quality and value.,2023-11-30
+R00380,P0115,C00331,4,Great customer support.,2024-11-12
+R00381,P0085,C00083,3,Met expectations.,2025-07-18
+R00382,P0063,C00086,3,Packaging was damaged.,2023-11-26
+R00383,P0029,C00265,2,Would purchase again.,2025-03-14
+R00384,P0020,C00394,1,Would purchase again.,2024-09-12
+R00385,P0067,C00217,2,Would purchase again.,2025-04-09
+R00386,P0091,C00149,1,Below average performance.,2024-08-08
+R00387,P0085,C00203,4,Arrived late but works well.,2025-06-03
+R00388,P0105,C00020,2,Would purchase again.,2024-06-11
+R00389,P0033,C00396,4,Arrived late but works well.,2025-05-20
+R00390,P0094,C00231,3,Would purchase again.,2025-10-05
+R00391,P0048,C00006,2,Great customer support.,2025-04-27
+R00392,P0103,C00313,5,Below average performance.,2025-07-14
+R00393,P0041,C00325,3,Met expectations.,2024-11-06
+R00394,P0009,C00079,5,Sturdy build and easy to use.,2025-09-07
+R00395,P0048,C00224,5,Below average performance.,2025-07-02
+R00396,P0102,C00252,1,Met expectations.,2025-05-14
+R00397,P0087,C00368,5,Great customer support.,2025-02-28
+R00398,P0054,C00179,2,Below average performance.,2024-06-29
+R00399,P0023,C00067,4,Great customer support.,2024-07-27
+R00400,P0065,C00131,5,Arrived late but works well.,2025-03-19
+R00401,P0021,C00207,1,Excellent quality and value.,2023-12-03
+R00402,P0032,C00176,5,Excellent quality and value.,2024-08-22
+R00403,P0109,C00096,4,Would purchase again.,2025-08-10
+R00404,P0026,C00328,2,Great customer support.,2025-08-14
+R00405,P0033,C00134,5,Top-notch and highly recommended.,2025-05-08
+R00406,P0060,C00005,3,Would purchase again.,2025-06-15
+R00407,P0009,C00367,4,Arrived late but works well.,2024-06-25
+R00408,P0081,C00016,5,Below average performance.,2023-10-29
+R00409,P0070,C00238,4,Top-notch and highly recommended.,2025-07-10
+R00410,P0046,C00053,4,Packaging was damaged.,2025-05-26
+R00411,P0007,C00273,4,Great customer support.,2023-11-26
+R00412,P0007,C00295,4,Below average performance.,2025-08-29
+R00413,P0101,C00389,1,Below average performance.,2024-10-08
+R00414,P0069,C00088,1,Item not as described.,2024-07-17
+R00415,P0033,C00347,1,Sturdy build and easy to use.,2025-03-13
+R00416,P0114,C00281,4,Arrived late but works well.,2025-02-08
+R00417,P0010,C00021,2,Excellent quality and value.,2025-02-12
+R00418,P0081,C00110,3,Item not as described.,2024-07-26
+R00419,P0104,C00136,1,Packaging was damaged.,2024-10-26
+R00420,P0028,C00174,4,Excellent quality and value.,2023-11-23
+R00421,P0047,C00034,1,Item not as described.,2025-05-17
+R00422,P0046,C00291,3,Would purchase again.,2025-07-11
+R00423,P0022,C00282,1,Top-notch and highly recommended.,2023-11-19
+R00424,P0021,C00356,4,Top-notch and highly recommended.,2025-10-01
+R00425,P0111,C00291,1,Would purchase again.,2024-12-16
+R00426,P0056,C00271,2,Packaging was damaged.,2024-11-09
+R00427,P0032,C00323,4,Top-notch and highly recommended.,2023-11-25
+R00428,P0032,C00393,2,Below average performance.,2024-08-26
+R00429,P0115,C00164,5,Sturdy build and easy to use.,2024-10-22
+R00430,P0036,C00107,5,Sturdy build and easy to use.,2025-02-18
+R00431,P0031,C00376,5,Packaging was damaged.,2025-08-09
+R00432,P0070,C00010,3,Packaging was damaged.,2025-08-12
+R00433,P0054,C00158,1,Great customer support.,2024-03-26
+R00434,P0021,C00125,1,Packaging was damaged.,2025-08-05
+R00435,P0035,C00228,4,Excellent quality and value.,2025-06-20
+R00436,P0078,C00217,2,Great customer support.,2025-01-28
+R00437,P0023,C00331,2,Below average performance.,2024-12-20
+R00438,P0042,C00248,4,Would purchase again.,2025-02-12
+R00439,P0024,C00111,5,Sturdy build and easy to use.,2025-06-04
+R00440,P0094,C00076,2,Top-notch and highly recommended.,2024-03-19
+R00441,P0074,C00153,1,Top-notch and highly recommended.,2025-10-10
+R00442,P0069,C00056,3,Below average performance.,2024-01-30
+R00443,P0042,C00158,2,Arrived late but works well.,2023-12-24
+R00444,P0030,C00259,1,Met expectations.,2024-04-02
+R00445,P0071,C00031,5,Would purchase again.,2025-01-14
+R00446,P0006,C00128,3,Met expectations.,2024-08-06
+R00447,P0072,C00213,5,Would purchase again.,2024-03-21
+R00448,P0052,C00046,1,Below average performance.,2024-09-29
+R00449,P0090,C00163,5,Packaging was damaged.,2024-09-26
+R00450,P0082,C00376,4,Great customer support.,2024-01-08
+R00451,P0100,C00093,1,Top-notch and highly recommended.,2025-05-30
+R00452,P0026,C00141,5,Packaging was damaged.,2024-08-10
+R00453,P0100,C00286,4,Met expectations.,2025-09-06
+R00454,P0041,C00139,4,Packaging was damaged.,2024-02-01
+R00455,P0068,C00267,5,Excellent quality and value.,2024-12-18
+R00456,P0054,C00068,5,Packaging was damaged.,2024-10-17
+R00457,P0060,C00242,4,Arrived late but works well.,2024-11-24
+R00458,P0077,C00354,1,Packaging was damaged.,2023-11-04
+R00459,P0055,C00069,1,Packaging was damaged.,2025-10-07
+R00460,P0024,C00287,5,Would purchase again.,2024-10-17
+R00461,P0119,C00092,3,Great customer support.,2024-05-10
+R00462,P0095,C00343,2,Item not as described.,2025-10-08
+R00463,P0086,C00003,5,Item not as described.,2023-12-18
+R00464,P0040,C00163,4,Packaging was damaged.,2024-12-13
+R00465,P0082,C00341,3,Met expectations.,2025-07-21
+R00466,P0064,C00060,3,Below average performance.,2024-09-18
+R00467,P0034,C00341,2,Below average performance.,2025-04-05
+R00468,P0087,C00010,2,Sturdy build and easy to use.,2024-01-25
+R00469,P0039,C00251,3,Arrived late but works well.,2024-11-11
+R00470,P0111,C00155,1,Excellent quality and value.,2024-07-12
+R00471,P0101,C00357,4,Great customer support.,2025-06-25
+R00472,P0111,C00140,5,Arrived late but works well.,2024-02-08
+R00473,P0001,C00343,3,Would purchase again.,2024-04-12
+R00474,P0106,C00086,2,Would purchase again.,2025-03-21
+R00475,P0020,C00087,2,Met expectations.,2024-08-28
+R00476,P0111,C00399,2,Excellent quality and value.,2023-12-30
+R00477,P0025,C00154,3,Item not as described.,2023-11-16
+R00478,P0006,C00397,2,Below average performance.,2025-07-30
+R00479,P0116,C00099,1,Packaging was damaged.,2025-03-28
+R00480,P0094,C00044,1,Would purchase again.,2025-03-14
+R00481,P0084,C00038,4,Met expectations.,2024-10-09
+R00482,P0073,C00260,4,Would purchase again.,2024-07-30
+R00483,P0120,C00206,1,Would purchase again.,2024-06-05
+R00484,P0112,C00303,3,Excellent quality and value.,2024-12-24
+R00485,P0113,C00008,4,Great customer support.,2023-12-11
+R00486,P0082,C00098,4,Would purchase again.,2024-03-23
+R00487,P0104,C00008,3,Would purchase again.,2024-04-01
+R00488,P0003,C00217,4,Sturdy build and easy to use.,2025-04-26
+R00489,P0036,C00347,5,Met expectations.,2024-09-09
+R00490,P0070,C00075,5,Item not as described.,2025-09-13
+R00491,P0108,C00315,1,Item not as described.,2025-01-17
+R00492,P0038,C00059,5,Sturdy build and easy to use.,2025-09-09
+R00493,P0065,C00017,5,Met expectations.,2024-01-09
+R00494,P0083,C00378,3,Sturdy build and easy to use.,2023-11-22
+R00495,P0038,C00307,4,Met expectations.,2025-04-28
+R00496,P0028,C00057,1,Met expectations.,2025-03-27
+R00497,P0047,C00376,2,Excellent quality and value.,2024-10-01
+R00498,P0073,C00138,2,Packaging was damaged.,2025-04-05
+R00499,P0047,C00290,3,Packaging was damaged.,2025-06-29
+R00500,P0010,C00122,1,Arrived late but works well.,2025-05-24
+R00501,P0088,C00143,5,Sturdy build and easy to use.,2024-01-30
+R00502,P0090,C00247,5,Top-notch and highly recommended.,2025-06-29
+R00503,P0072,C00342,2,Sturdy build and easy to use.,2025-01-07
+R00504,P0005,C00142,5,Below average performance.,2025-06-08
+R00505,P0013,C00153,1,Met expectations.,2025-07-27
+R00506,P0086,C00365,5,Would purchase again.,2024-10-06
+R00507,P0034,C00181,2,Great customer support.,2025-08-13
+R00508,P0025,C00273,5,Excellent quality and value.,2025-01-23
+R00509,P0023,C00363,1,Great customer support.,2024-10-06
+R00510,P0105,C00322,1,Met expectations.,2025-05-30
+R00511,P0112,C00349,5,Top-notch and highly recommended.,2025-01-25
+R00512,P0085,C00085,4,Great customer support.,2024-08-16
+R00513,P0003,C00304,3,Met expectations.,2025-07-08
+R00514,P0008,C00386,1,Sturdy build and easy to use.,2024-01-14
+R00515,P0046,C00125,1,Below average performance.,2025-01-17
+R00516,P0114,C00308,2,Item not as described.,2024-04-27
+R00517,P0062,C00352,4,Sturdy build and easy to use.,2024-03-22
+R00518,P0039,C00072,2,Item not as described.,2025-06-10
+R00519,P0051,C00356,2,Arrived late but works well.,2023-11-28
+R00520,P0103,C00283,2,Packaging was damaged.,2024-04-11
+R00521,P0022,C00057,4,Packaging was damaged.,2025-06-09
+R00522,P0045,C00106,2,Below average performance.,2024-11-07
+R00523,P0075,C00189,5,Sturdy build and easy to use.,2024-12-21
+R00524,P0023,C00268,1,Met expectations.,2023-12-27
+R00525,P0049,C00326,3,Excellent quality and value.,2023-12-07
+R00526,P0080,C00171,3,Top-notch and highly recommended.,2024-11-29
+R00527,P0116,C00152,4,Would purchase again.,2024-07-17
+R00528,P0051,C00101,4,Below average performance.,2025-02-12
+R00529,P0028,C00057,3,Would purchase again.,2025-10-05
+R00530,P0099,C00025,5,Below average performance.,2025-07-07
+R00531,P0106,C00276,1,Top-notch and highly recommended.,2025-06-17
+R00532,P0029,C00175,5,Packaging was damaged.,2024-01-15
+R00533,P0059,C00173,3,Would purchase again.,2025-06-29
+R00534,P0120,C00229,3,Would purchase again.,2024-07-16
+R00535,P0102,C00134,1,Sturdy build and easy to use.,2024-09-08
+R00536,P0070,C00375,1,Would purchase again.,2024-10-08
+R00537,P0113,C00213,4,Packaging was damaged.,2023-11-20
+R00538,P0078,C00097,4,Packaging was damaged.,2025-04-09
+R00539,P0093,C00112,5,Packaging was damaged.,2025-05-28
+R00540,P0113,C00209,3,Item not as described.,2024-09-09
+R00541,P0028,C00122,5,Top-notch and highly recommended.,2025-10-10
+R00542,P0074,C00113,4,Packaging was damaged.,2024-08-11
+R00543,P0110,C00322,2,Below average performance.,2025-03-10
+R00544,P0047,C00117,1,Met expectations.,2025-02-07
+R00545,P0004,C00386,3,Top-notch and highly recommended.,2025-10-06
+R00546,P0088,C00398,3,Met expectations.,2024-08-09
+R00547,P0002,C00259,2,Sturdy build and easy to use.,2025-05-31
+R00548,P0110,C00218,3,Top-notch and highly recommended.,2025-07-17
+R00549,P0064,C00216,3,Arrived late but works well.,2025-04-15
+R00550,P0029,C00381,2,Would purchase again.,2024-04-10
+R00551,P0089,C00012,4,Met expectations.,2025-01-10
+R00552,P0095,C00179,1,Would purchase again.,2024-08-05
+R00553,P0047,C00073,4,Top-notch and highly recommended.,2025-04-21
+R00554,P0115,C00004,2,Item not as described.,2024-09-06
+R00555,P0110,C00133,5,Item not as described.,2024-12-02
+R00556,P0015,C00053,1,Great customer support.,2025-08-05
+R00557,P0038,C00069,5,Item not as described.,2025-09-16
+R00558,P0097,C00076,3,Arrived late but works well.,2025-06-08
+R00559,P0114,C00173,1,Sturdy build and easy to use.,2024-03-07
+R00560,P0049,C00139,5,Below average performance.,2024-09-02
+R00561,P0072,C00348,5,Would purchase again.,2025-01-11
+R00562,P0040,C00126,5,Item not as described.,2024-03-07
+R00563,P0016,C00027,3,Packaging was damaged.,2025-08-17
+R00564,P0102,C00214,1,Item not as described.,2023-12-27
+R00565,P0108,C00259,4,Would purchase again.,2023-11-20
+R00566,P0105,C00021,3,Great customer support.,2024-04-02
+R00567,P0034,C00139,1,Arrived late but works well.,2025-04-01
+R00568,P0006,C00028,5,Arrived late but works well.,2024-11-27
+R00569,P0103,C00081,2,Great customer support.,2024-11-26
+R00570,P0104,C00113,2,Packaging was damaged.,2024-02-07
+R00571,P0113,C00128,3,Would purchase again.,2024-03-29
+R00572,P0087,C00044,4,Great customer support.,2023-12-03
+R00573,P0053,C00068,4,Great customer support.,2024-10-29
+R00574,P0114,C00109,1,Below average performance.,2025-09-17
+R00575,P0021,C00152,2,Would purchase again.,2023-11-29
+R00576,P0099,C00142,5,Met expectations.,2025-05-15
+R00577,P0111,C00120,4,Arrived late but works well.,2024-11-29
+R00578,P0029,C00282,4,Item not as described.,2024-12-23
+R00579,P0099,C00203,2,Item not as described.,2025-03-20
+R00580,P0002,C00259,5,Met expectations.,2024-07-30
+R00581,P0097,C00139,1,Would purchase again.,2025-03-07
+R00582,P0026,C00175,1,Met expectations.,2024-05-19
+R00583,P0044,C00006,1,Top-notch and highly recommended.,2025-08-25
+R00584,P0096,C00052,1,Arrived late but works well.,2024-08-04
+R00585,P0018,C00033,2,Top-notch and highly recommended.,2025-08-04
+R00586,P0098,C00241,1,Met expectations.,2025-05-06
+R00587,P0030,C00145,2,Packaging was damaged.,2025-04-19
+R00588,P0108,C00296,4,Top-notch and highly recommended.,2023-11-28
+R00589,P0023,C00146,2,Excellent quality and value.,2025-08-23
+R00590,P0048,C00300,3,Item not as described.,2024-03-26
+R00591,P0055,C00111,3,Packaging was damaged.,2025-02-25
+R00592,P0084,C00260,4,Below average performance.,2025-08-07
+R00593,P0110,C00356,5,Top-notch and highly recommended.,2024-07-08
+R00594,P0023,C00240,3,Packaging was damaged.,2024-02-26
+R00595,P0040,C00231,2,Met expectations.,2025-03-30
+R00596,P0064,C00241,4,Met expectations.,2024-08-26
+R00597,P0072,C00057,5,Top-notch and highly recommended.,2024-03-06
+R00598,P0014,C00335,3,Met expectations.,2024-07-23
+R00599,P0087,C00346,5,Below average performance.,2023-10-13
+R00600,P0110,C00192,1,Would purchase again.,2024-04-11
+R00601,P0078,C00284,1,Below average performance.,2024-10-02
+R00602,P0002,C00350,1,Item not as described.,2025-07-26
+R00603,P0004,C00174,3,Item not as described.,2025-03-03
+R00604,P0088,C00348,5,Arrived late but works well.,2025-07-11
+R00605,P0115,C00365,3,Met expectations.,2024-07-18
+R00606,P0100,C00188,5,Top-notch and highly recommended.,2025-08-28
+R00607,P0009,C00098,2,Would purchase again.,2024-04-11
+R00608,P0016,C00010,2,Sturdy build and easy to use.,2024-11-26
+R00609,P0096,C00231,3,Great customer support.,2023-10-23
+R00610,P0032,C00049,5,Packaging was damaged.,2025-09-09
+R00611,P0027,C00335,2,Met expectations.,2025-03-11
+R00612,P0015,C00172,5,Packaging was damaged.,2023-11-19
+R00613,P0113,C00222,2,Sturdy build and easy to use.,2025-09-04
+R00614,P0068,C00284,5,Sturdy build and easy to use.,2025-05-04
+R00615,P0100,C00167,3,Excellent quality and value.,2023-12-21
+R00616,P0025,C00282,3,Top-notch and highly recommended.,2024-04-21
+R00617,P0015,C00364,4,Top-notch and highly recommended.,2025-07-02
+R00618,P0012,C00129,2,Great customer support.,2025-08-20
+R00619,P0071,C00086,1,Below average performance.,2024-08-15
+R00620,P0100,C00087,4,Would purchase again.,2024-06-14
+R00621,P0024,C00392,1,Top-notch and highly recommended.,2024-01-19
+R00622,P0070,C00381,2,Would purchase again.,2024-09-12
+R00623,P0112,C00372,3,Met expectations.,2024-11-03
+R00624,P0041,C00399,1,Below average performance.,2023-12-03
+R00625,P0060,C00066,3,Arrived late but works well.,2025-04-07
+R00626,P0109,C00140,4,Below average performance.,2023-12-22
+R00627,P0031,C00186,4,Arrived late but works well.,2023-12-07
+R00628,P0021,C00146,3,Great customer support.,2024-08-22
+R00629,P0060,C00059,5,Great customer support.,2024-07-29
+R00630,P0075,C00007,2,Top-notch and highly recommended.,2023-12-07
+R00631,P0080,C00170,5,Below average performance.,2023-11-14
+R00632,P0078,C00194,4,Arrived late but works well.,2025-06-26
+R00633,P0089,C00355,2,Excellent quality and value.,2025-07-13
+R00634,P0014,C00077,5,Sturdy build and easy to use.,2025-08-27
+R00635,P0102,C00324,1,Below average performance.,2025-03-03
+R00636,P0082,C00151,5,Sturdy build and easy to use.,2025-05-08
+R00637,P0014,C00115,3,Great customer support.,2023-12-08
+R00638,P0024,C00146,1,Top-notch and highly recommended.,2023-12-21
+R00639,P0115,C00149,3,Sturdy build and easy to use.,2025-05-24
+R00640,P0072,C00359,1,Arrived late but works well.,2023-10-19
+R00641,P0109,C00125,4,Packaging was damaged.,2023-12-03
+R00642,P0025,C00142,2,Excellent quality and value.,2024-02-21
+R00643,P0098,C00333,1,Item not as described.,2024-12-05
+R00644,P0109,C00306,4,Item not as described.,2024-10-02
+R00645,P0108,C00340,4,Sturdy build and easy to use.,2024-05-06
+R00646,P0028,C00205,2,Sturdy build and easy to use.,2024-08-06
+R00647,P0088,C00264,2,Met expectations.,2023-10-19
+R00648,P0018,C00388,1,Top-notch and highly recommended.,2025-01-14
+R00649,P0057,C00070,4,Arrived late but works well.,2024-12-24
+R00650,P0098,C00024,4,Item not as described.,2024-08-16
+R00651,P0042,C00380,2,Met expectations.,2025-04-05
+R00652,P0067,C00242,3,Packaging was damaged.,2024-04-12
+R00653,P0012,C00280,2,Item not as described.,2024-04-17
+R00654,P0036,C00276,3,Arrived late but works well.,2023-12-04
+R00655,P0069,C00141,3,Great customer support.,2024-03-27
+R00656,P0083,C00118,5,Great customer support.,2025-07-09
+R00657,P0076,C00354,3,Excellent quality and value.,2025-10-08
+R00658,P0091,C00328,2,Sturdy build and easy to use.,2024-02-24
+R00659,P0017,C00186,1,Item not as described.,2024-01-31
+R00660,P0043,C00162,4,Below average performance.,2023-10-15
+R00661,P0092,C00303,2,Excellent quality and value.,2025-05-16
+R00662,P0040,C00005,1,Met expectations.,2024-04-26
+R00663,P0022,C00400,3,Excellent quality and value.,2024-02-07
+R00664,P0064,C00155,5,Below average performance.,2023-12-01
+R00665,P0010,C00106,2,Item not as described.,2024-02-03
+R00666,P0105,C00159,4,Met expectations.,2025-06-29
+R00667,P0006,C00142,3,Item not as described.,2024-07-03
+R00668,P0017,C00095,5,Top-notch and highly recommended.,2023-12-10
+R00669,P0076,C00119,5,Great customer support.,2025-01-31
+R00670,P0063,C00216,3,Below average performance.,2024-01-08
+R00671,P0070,C00355,2,Below average performance.,2024-03-25
+R00672,P0107,C00372,3,Excellent quality and value.,2024-06-07
+R00673,P0086,C00399,3,Below average performance.,2025-09-10
+R00674,P0050,C00252,2,Sturdy build and easy to use.,2024-09-25
+R00675,P0080,C00020,1,Packaging was damaged.,2024-12-11
+R00676,P0068,C00370,3,Great customer support.,2024-06-21
+R00677,P0025,C00102,2,Below average performance.,2024-09-23
+R00678,P0033,C00283,3,Arrived late but works well.,2023-12-17
+R00679,P0001,C00001,3,Excellent quality and value.,2024-12-23
+R00680,P0079,C00396,4,Excellent quality and value.,2024-04-07
+R00681,P0017,C00059,4,Packaging was damaged.,2024-03-13
+R00682,P0043,C00123,3,Top-notch and highly recommended.,2024-02-18
+R00683,P0058,C00356,4,Sturdy build and easy to use.,2023-12-13
+R00684,P0019,C00382,3,Would purchase again.,2024-10-29
+R00685,P0054,C00351,2,Would purchase again.,2025-03-21
+R00686,P0114,C00340,3,Below average performance.,2025-04-20
+R00687,P0083,C00241,3,Arrived late but works well.,2025-08-31
+R00688,P0084,C00259,2,Great customer support.,2024-09-22
+R00689,P0001,C00144,1,Below average performance.,2025-08-18
+R00690,P0087,C00303,3,Item not as described.,2024-02-19
+R00691,P0016,C00066,3,Would purchase again.,2025-07-03
+R00692,P0024,C00037,5,Below average performance.,2024-05-26
+R00693,P0084,C00213,2,Excellent quality and value.,2024-09-24
+R00694,P0079,C00387,1,Great customer support.,2024-08-05
+R00695,P0064,C00317,3,Sturdy build and easy to use.,2023-12-01
+R00696,P0058,C00381,3,Sturdy build and easy to use.,2025-04-12
+R00697,P0024,C00140,2,Great customer support.,2025-06-25
+R00698,P0058,C00348,1,Top-notch and highly recommended.,2023-12-07
+R00699,P0101,C00251,1,Packaging was damaged.,2024-01-17
+R00700,P0064,C00189,5,Top-notch and highly recommended.,2025-07-28
+R00701,P0041,C00208,2,Below average performance.,2025-02-15
+R00702,P0033,C00012,3,Met expectations.,2024-03-02
+R00703,P0096,C00213,4,Would purchase again.,2024-09-13
+R00704,P0058,C00237,2,Would purchase again.,2025-05-24
+R00705,P0056,C00378,5,Great customer support.,2024-05-10
+R00706,P0095,C00150,1,Great customer support.,2023-11-15
+R00707,P0015,C00012,5,Sturdy build and easy to use.,2023-10-12
+R00708,P0065,C00204,3,Arrived late but works well.,2025-07-01
+R00709,P0113,C00112,3,Excellent quality and value.,2024-05-29
+R00710,P0012,C00306,1,Item not as described.,2024-04-20
+R00711,P0035,C00151,1,Excellent quality and value.,2025-02-15
+R00712,P0037,C00252,3,Met expectations.,2024-01-07
+R00713,P0112,C00234,4,Item not as described.,2024-04-21
+R00714,P0030,C00137,1,Excellent quality and value.,2024-05-19
+R00715,P0090,C00213,2,Item not as described.,2024-11-01
+R00716,P0011,C00017,5,Packaging was damaged.,2024-11-22
+R00717,P0060,C00002,5,Item not as described.,2024-01-30
+R00718,P0032,C00293,2,Excellent quality and value.,2024-01-03
+R00719,P0002,C00189,1,Packaging was damaged.,2024-08-10
+R00720,P0010,C00331,4,Sturdy build and easy to use.,2023-12-16
+R00721,P0046,C00197,4,Arrived late but works well.,2025-01-10
+R00722,P0022,C00162,2,Sturdy build and easy to use.,2024-10-30
+R00723,P0073,C00242,3,Item not as described.,2023-11-18
+R00724,P0118,C00250,1,Great customer support.,2024-06-05
+R00725,P0055,C00096,1,Great customer support.,2025-04-13
+R00726,P0059,C00394,3,Great customer support.,2025-02-12
+R00727,P0030,C00077,3,Item not as described.,2025-06-28
+R00728,P0053,C00386,3,Met expectations.,2023-10-12
+R00729,P0089,C00279,5,Excellent quality and value.,2025-08-17
+R00730,P0021,C00131,2,Item not as described.,2023-11-03
+R00731,P0082,C00341,4,Met expectations.,2024-04-30
+R00732,P0020,C00202,5,Sturdy build and easy to use.,2023-10-13
+R00733,P0115,C00131,4,Top-notch and highly recommended.,2025-05-16
+R00734,P0104,C00079,1,Met expectations.,2024-09-28
+R00735,P0080,C00063,1,Sturdy build and easy to use.,2025-08-30
+R00736,P0113,C00330,1,Excellent quality and value.,2025-05-20
+R00737,P0039,C00303,5,Item not as described.,2025-05-13
+R00738,P0035,C00016,1,Great customer support.,2023-12-16
+R00739,P0029,C00212,4,Would purchase again.,2025-04-22
+R00740,P0110,C00158,4,Met expectations.,2023-11-09
+R00741,P0056,C00269,3,Packaging was damaged.,2023-11-08
+R00742,P0094,C00196,1,Item not as described.,2024-08-28
+R00743,P0116,C00135,4,Met expectations.,2025-04-10
+R00744,P0055,C00050,1,Arrived late but works well.,2024-03-18
+R00745,P0053,C00213,2,Sturdy build and easy to use.,2025-01-28
+R00746,P0048,C00030,5,Below average performance.,2024-05-08
+R00747,P0067,C00039,2,Excellent quality and value.,2023-12-11
+R00748,P0055,C00126,3,Top-notch and highly recommended.,2025-04-06
+R00749,P0032,C00319,2,Arrived late but works well.,2024-05-31
+R00750,P0058,C00155,1,Arrived late but works well.,2024-05-16
+R00751,P0078,C00369,4,Sturdy build and easy to use.,2023-11-26
+R00752,P0090,C00346,5,Item not as described.,2025-10-05
+R00753,P0069,C00339,3,Excellent quality and value.,2024-06-16
+R00754,P0028,C00014,3,Excellent quality and value.,2025-05-04
+R00755,P0072,C00372,5,Sturdy build and easy to use.,2024-12-31
+R00756,P0109,C00040,4,Met expectations.,2024-10-17
+R00757,P0112,C00314,3,Packaging was damaged.,2023-11-18
+R00758,P0097,C00031,4,Packaging was damaged.,2024-05-11
+R00759,P0100,C00135,3,Would purchase again.,2023-12-27
+R00760,P0060,C00255,4,Below average performance.,2024-07-18
+R00761,P0013,C00097,1,Great customer support.,2025-02-22
+R00762,P0084,C00073,3,Would purchase again.,2025-08-03
+R00763,P0018,C00322,2,Below average performance.,2024-07-30
+R00764,P0051,C00124,3,Below average performance.,2024-06-14
+R00765,P0050,C00126,4,Below average performance.,2024-08-31
+R00766,P0084,C00069,5,Excellent quality and value.,2024-11-18
+R00767,P0043,C00214,5,Arrived late but works well.,2025-08-23
+R00768,P0097,C00354,4,Met expectations.,2023-12-27
+R00769,P0085,C00208,1,Sturdy build and easy to use.,2024-07-28
+R00770,P0046,C00206,2,Would purchase again.,2024-08-10
+R00771,P0024,C00006,3,Met expectations.,2023-10-28
+R00772,P0092,C00375,3,Great customer support.,2025-07-12
+R00773,P0005,C00243,4,Great customer support.,2024-11-09
+R00774,P0030,C00101,3,Excellent quality and value.,2024-07-13
+R00775,P0043,C00375,4,Arrived late but works well.,2024-06-23
+R00776,P0053,C00297,4,Top-notch and highly recommended.,2025-09-26
+R00777,P0024,C00191,4,Met expectations.,2025-06-18
+R00778,P0103,C00258,5,Packaging was damaged.,2025-09-02
+R00779,P0014,C00376,3,Met expectations.,2023-10-11
+R00780,P0100,C00059,5,Sturdy build and easy to use.,2024-10-14
+R00781,P0036,C00037,4,Met expectations.,2024-10-02
+R00782,P0026,C00300,4,Met expectations.,2024-11-16
+R00783,P0119,C00298,4,Excellent quality and value.,2025-02-08
+R00784,P0013,C00253,3,Excellent quality and value.,2023-10-24
+R00785,P0104,C00211,5,Packaging was damaged.,2024-03-28
+R00786,P0021,C00107,3,Met expectations.,2023-10-30
+R00787,P0090,C00172,2,Below average performance.,2023-11-21
+R00788,P0098,C00209,2,Packaging was damaged.,2024-03-14
+R00789,P0040,C00321,2,Item not as described.,2024-06-10
+R00790,P0078,C00320,2,Item not as described.,2024-02-16
+R00791,P0085,C00004,4,Packaging was damaged.,2023-10-30
+R00792,P0043,C00251,5,Sturdy build and easy to use.,2024-10-26
+R00793,P0059,C00165,1,Below average performance.,2023-11-29
+R00794,P0049,C00286,1,Packaging was damaged.,2025-02-13
+R00795,P0047,C00174,2,Would purchase again.,2025-09-07
+R00796,P0114,C00158,5,Top-notch and highly recommended.,2025-04-04
+R00797,P0019,C00186,3,Below average performance.,2025-06-03
+R00798,P0012,C00157,3,Packaging was damaged.,2023-12-11
+R00799,P0036,C00366,2,Below average performance.,2024-07-08
+R00800,P0094,C00323,2,Excellent quality and value.,2025-03-17
